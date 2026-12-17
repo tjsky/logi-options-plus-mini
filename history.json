@@ -1,6 +1,6 @@
 {
   "repository": "tjsky/logi-options-plus-mini",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "points": [
     {
       "date": "2026-01-04",
@@ -1384,6 +1384,10 @@
     },
     {
       "date": "2026-12-16",
+      "stars": 821
+    },
+    {
+      "date": "2026-12-17",
       "stars": 821
     }
   ]
