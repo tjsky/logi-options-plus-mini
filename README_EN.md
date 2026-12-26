@@ -82,6 +82,9 @@ When the same version is already installed, the official installer skips install
 **Which edition should I choose?**
 When in doubt, choose the online edition (the newest version, with the full set of configurable features). Choose the offline edition if you want a smaller disk footprint and don't need the online-dependent features, or want to change feature switches without uninstalling first — and don't need to chase the latest version.
 
+**Why doesn't the installed size match what the UI says?**
+The online edition's 750 MB and the offline edition's 500 MB shown in the UI are sizes **with the default settings**. If you enable fewer or more features, the actual disk usage will change accordingly.
+
 **Will I lose my button configurations?**
 Not if you check "Keep your existing settings": they are backed up first and restored after installation. If some files are locked during restore, the backup is kept and you will be told.
 
